@@ -1,0 +1,27 @@
+.contenedor-principal{
+    max-width: 1440px;
+    margin: auto;
+}
+.contenedor{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    height: 900px;
+}
+header{
+ height: 350px;
+ background-color: chocolate;
+}
+footer{
+    height: 50px;
+    background-color: cornflowerblue;
+}
+nav{
+    background-color: aqua;
+}
+main{
+    background-color: crimson;
+}
+.login{
+    background-color: bisque;
+
+}

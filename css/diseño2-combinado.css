@@ -1,0 +1,22 @@
+.contenedor{
+    max-width: 1440px;
+    margin: auto;
+    background-color: antiquewhite;
+}
+.contenedor-img1, .contenedor-img2{
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+    height: 50vh;
+    background-color: aqua;
+}
+.contenedorinfo{
+    display: grid;
+    grid-template-columns: 5fr 2fr;
+    background-color: blue;
+}
+header{
+    height: 25vh;
+    background-color: brown;
+}
+nav{height: 15vh; background-color: cornflowerblue;}
+footer{height: 10vh;background-color: coral;}
